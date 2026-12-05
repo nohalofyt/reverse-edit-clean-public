@@ -4,7 +4,7 @@ Estilo padrão quando o usuário **não** manda outro vídeo exemplo, projeto re
 
 ## Formato
 
-- **1080×1920** vertical, **30 fps**, HyperFrames. Duração = vídeo/roteiro. Cortes limpos; blur nas transições. Idioma do usuário (padrão pt-BR).
+- **1080×1920** vertical, **30 fps**, HyperFrames. Duração = vídeo/roteiro. Cortes limpos; blur nas transições. Idioma do usuário (padrão pt-BR). **Arquivo final ≤10 MB** por padrão (~1 Mbps vídeo + 96 kbps áudio).
 
 ## Fundo / textura
 

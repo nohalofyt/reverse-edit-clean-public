@@ -48,7 +48,7 @@ Carregar `/hyperframes` e `/hyperframes-cli` antes de montar o projeto. Mídia �
 7. **Captions** — palavra-a-palavra, `data-in`/`data-out`, `data-t`, `display:none→inline-block`, reveal ~-0.12–0.15s, blur; sem legenda duplicada.
 8. **Áudio e SFX** — converter a voz para `assets/audio/narration.m4a` (AAC), ajustar duração/trim para casar com as cenas. **Efeitos sonoros** alinhados a transições e palavras-chave (seção abaixo), mixados sob a voz. Manter volume natural, sem clipping.
 9. **Check** — `npx hyperframes check`: **0 erros** (lint, runtime, layout, motion, contrast, craft, audio). Conferir simetria no snapshot.
-10. **Render** — `npx hyperframes render -o out.mp4` (não entregar só preview); validar com `ffprobe` (1080×1920, 30fps, h264+aac, duração).
+10. **Render** — `npx hyperframes render -o out.mp4` (não entregar só preview); validar com `ffprobe` (1080×1920, 30fps, h264+aac, duração). **Tamanho alvo padrão: ≤10 MB** (~1 Mbps vídeo + 96 kbps áudio em 1080×1920). Se o usuário pedir outro tamanho, seguir o pedido.
 11. **REVERSE.md** — entrada, saída, estrutura, ordem + falas, áudio usado, SFX, validação e comandos.
 
 ## Efeitos sonoros (SFX)
