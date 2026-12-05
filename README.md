@@ -20,7 +20,7 @@ OpenCode discovers `.opencode/skills/reverse-edit-clean/SKILL.md`. Invoke `@reve
 
 ## Two modes
 
-1. **Reverse / recreate a video (default).** Input a `*.mp4`/`*.mov`/`*.mkv`/`*.webm`/`*.gif`/URL. Same subject, **exact spoken words**, **original audio**, scene order, timing, visual style; **1080×1920, 30fps**; editable HyperFrames; render `out.mp4`. **Only change: strip TikTok watermark.**
+1. **Edit / recreate a video (default).** Input a `*.mp4`/`*.mov`/`*.mkv`/`*.webm`/`*.gif`/URL, usually **with a voice/audio file**. Same subject, **exact spoken words**, scene order, timing and visual style; **the user's voice replaces the original audio** (no re-recording; original audio kept if no voice is sent); **1080×1920, 30fps**; editable HyperFrames; render `out.mp4`. **Only change: strip TikTok watermark.** No added disclaimers/CTAs on screen.
 2. **Script → same style (`Modo roteiro`).** Input a **script**; output a **new** HyperFrames video in **this style**; **not** frame-for-frame identical; **not** just a script without style. **Default style = `references/style-pack.md`**; no need to resend style. Don't invent content/facts; don't re-record audio; use provided/original audio or silence. **TikTok still removed.**
 
 ## Quick AI usage
@@ -28,7 +28,7 @@ OpenCode discovers `.opencode/skills/reverse-edit-clean/SKILL.md`. Invoke `@reve
 ```text
 @reverse-edit-clean
 ```
-- **Reverse:** `caminho/ou/url/do/video.mp4` (+ optional output dir).
+- **Edit:** `video.mp4` + optional `voz.m4a` (+ optional output dir).
 - **Script mode:** "roteiro" + optional `duração`, `idioma`, `áudio`, `output`. Style default = `references/style-pack.md`. No style to resend.
 
 ## Pipeline
