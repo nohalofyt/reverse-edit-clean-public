@@ -14,7 +14,7 @@ Never add, output, or recreate a **TikTok watermark**. Forbidden: `.tiktok-mark`
 
 ## Modes
 
-1. **reverse-edit-clean / edit mode (default):** recreate an existing video + strip TikTok. Same subject, exact words, scene order, timing, style; 1080×1920/30fps. **Use the voice/audio file the user provides** (`assets/audio/narration.m4a`); if none, keep the video's original audio. Never re-record or invent voice. `transcript.json` word-level. Editable HyperFrames + `out.mp4` + `REVERSE.md`. Don't invent content. Preserve `@amann.dev` only if it is content and not inside TikTok; never add it for branding.
+1. **reverse-edit-clean / edit mode (default):** recreate an existing video + strip TikTok. Same subject, exact words, scene order, timing, style; 1080×1920/30fps. **Use the voice/audio file the user provides** (`assets/audio/narration.m4a`); **ask for it whenever a video is requested and no voice is attached**; if the user explicitly allows the video's own audio, use it. Never re-record or invent voice. `transcript.json` word-level. Editable HyperFrames + `out.mp4` + `REVERSE.md`. Don't invent content. Preserve `@amann.dev` only if it is content and not inside TikTok; never add it for branding.
 2. **script mode (`Modo roteiro`):** script → new video in same style. Requires script + style. **Default style = `references/style-pack.md`.** No need to resend style each time. Override with reference video / reverted project / explicit style pack. Style applies; content from script. Not frame-identical. No invented content/facts. Audio original/fornecido/silent; no re-record; no invented voice. No TikTok. **"Só manda o roteiro" works because style is baked in**, but not if you also forbid reading `references/style-pack.md`.
 
 ## On-screen content rules
@@ -22,7 +22,8 @@ Never add, output, or recreate a **TikTok watermark**. Forbidden: `.tiktok-mark`
 - Render only the video/script content. **No added disclaimers, warnings, CTAs, links, bios, footers, or slogans.**
 - Production rules never become on-screen text: never write `sem TikTok`, `sem áudio`, `silencioso`, `permitido`, `open source` etc.
 - **Symmetry:** cards, lists, columns and grid aligned and centered; same width/height/padding; no overflow or crooked boxes. Verify in snapshots + `npm run check`.
-- Audio: the user's voice file, unmodified in content; no TTS, no re-record; silent only if requested.
+- Audio: the user's voice file, unmodified in content; no TTS, no re-record; **ask for the voice when a video is requested without one**; silent only if requested.
+- **Sound effects:** subtle whooshes on transitions, clicks on keywords, card pops, short risers; mixed **-18 to -24 dB under the voice**, aligned to the frame; never cover speech; none if the user says no SFX.
 
 ## What the agent must not do
 

@@ -39,8 +39,14 @@ Estilo padrão quando o usuário **não** manda outro vídeo exemplo, projeto re
 ## Conteúdo
 
 - Falas e texto **exatos** do vídeo/roteiro; nada inventado, nada resumido sem pedido.
-- Áudio: voz fornecida pelo usuário; sem regravação. Sem voz, áudio original do vídeo.
+- Áudio: voz fornecida pelo usuário; sem regravação. Sem voz, pedir.
 - Sem texto de produção na tela (`sem TikTok`, `sem áudio`, `silencioso`, `permitido` etc.). Sem CTA, link, bio ou footer que não exista no vídeo/roteiro.
+
+## Efeitos sonoros
+
+- Whoosh/blur nas transições; click/tick em palavra-chave; pop de card; riser curto antes de virada.
+- Volume **-18 a -24 dB** sob a voz; alinhados ao frame; discretos, nunca cobrindo fala.
+- Sem SFX constante; respeitar pedido de "sem efeitos".
 
 ## Referência concreta
 

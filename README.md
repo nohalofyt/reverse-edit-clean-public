@@ -28,7 +28,7 @@ OpenCode discovers `.opencode/skills/reverse-edit-clean/SKILL.md`. Invoke `@reve
 ```text
 @reverse-edit-clean
 ```
-- **Edit:** `video.mp4` + optional `voz.m4a` (+ optional output dir).
+- **Edit:** `video.mp4` + `voz.m4a`. **If no voice file is sent, ask for it before starting** (no TTS, no invented voice).
 - **Script mode:** "roteiro" + optional `duração`, `idioma`, `áudio`, `output`. Style default = `references/style-pack.md`. No style to resend.
 
 ## Pipeline
