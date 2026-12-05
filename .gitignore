@@ -1,0 +1,8 @@
+node_modules/
+out.mp4
+.hyperframes/
+ref/frames/
+*.mp4
+*.mov
+*.mkv
+*.webm
